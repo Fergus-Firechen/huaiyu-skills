@@ -1,0 +1,5 @@
+# 核心发布引擎（单独 clone 后 uv pip install -e，会自动带来下面前两项）：
+#   https://github.com/dreammis/social-auto-upload
+patchright>=1.58        # 浏览器自动化（连接专用 Chrome 的 CDP）
+opencv-python>=4.13     # 抠视频第一帧当封面
+openpyxl>=3.1           # 读本地 FAB 产品资料表（可选功能 fab_find）

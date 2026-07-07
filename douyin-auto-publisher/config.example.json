@@ -1,0 +1,11 @@
+{
+  "_help": "复制本文件为 config.json 并填好下面的值。config.json 已被 .gitignore 排除，不会入库。字段说明见 README。",
+  "video_dir": "D:/你的收件夹/剪好的视频放这里",
+  "chrome_exe": "C:/Program Files/Google/Chrome/Application/chrome.exe",
+  "chrome_port": 9334,
+  "chrome_profile": "C:/Users/你的用户名/douyin-chrome",
+  "sau_root": "D:/你的路径/social-auto-upload",
+  "fixed_tags": [],
+  "fab_dir": "",
+  "creator_home": "https://creator.douyin.com"
+}
